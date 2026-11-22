@@ -1,0 +1,8 @@
+# Kubernetes resource icons
+
+SVGs in this directory are the labeled Kubernetes resource icons, downloaded unchanged from:
+https://github.com/kubernetes/community/tree/main/icons/svg/resources/labeled
+
+Copyright The Kubernetes Authors. The upstream Apache-2.0 LICENSE and icon README are included in this directory. No KubeDiagrams source code or screenshots are included in the application.
+
+Kubernetes is a registered trademark of The Linux Foundation. These symbols identify Kubernetes resources; this application is not an official Kubernetes project.
