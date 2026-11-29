@@ -1,0 +1,31 @@
+1:"$Sreact.fragment"
+2:I[7121,[],""]
+3:I[4581,[],""]
+c:"static/chunks/290-70e077d3eff6fca4.js"
+d:"static/chunks/119-48b78f42fbb7ded3.js"
+e:"static/chunks/app/questions/%5Bid%5D/page-5c5ddf9410c8d47c.js"
+f:I[633,["290","$c","119","$d","202","$e"],"default"]
+10:I[484,[],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[484,[],"$14"]
+16:"MetadataBoundary"
+17:I[484,[],"$16"]
+:HL["/science-supper/_next/static/css/b65e2a2b0f918e0a.css","style"]
+5:X
+8:X
+8:C
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$Lf","biology-170",{"question":{"id":"biology-170","subject":"biology","topics":["B5"],"title":"Inherited mutations","prompt":"Why can a mutation in a gamete be inherited but one confined to a skin cell usually cannot?","answer":"Gametes contribute DNA to offspring; ordinary skin cells do not.","discuss":"Which cells link one generation to the next?","zh":{"title":"可遺傳突變","prompt":"為甚麼配子突變能遺傳，但只在皮膚細胞出現的突變通常不能？","answer":"配子把DNA傳給後代；普通皮膚細胞不會。","discuss":"哪些細胞連接上一代與下一代？"}}}]],null,["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$5"}}]]
+9:[["children",{"s":{"n":"id","t":"d","k":"biology-170","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"p":"$@a","v":"$8","s":"$5"},"c":"$Qb"}]]
+6:[["children",{"s":"questions","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"p":"$@7","v":"$8","s":"$5"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/science-supper/_next/static/css/b65e2a2b0f918e0a.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]]}],"p":"$@4","v":null,"s":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Inherited mutations · Science Supper"}],["$","meta","1",{"name":"description","content":"600 original OCR Gateway Combined Science discussion questions for the dinner table: 200 each in Biology, Chemistry and Physics."}]]}]}],null]}],null]}],"p":"$@18","v":null,"s":"$5"}},"a":"$@19","u":"$@1a","b":"AhQXZbg0trRxJbVV1K5Yq"}
+12:null
+5:300
+1a:true
+5:C
+19:0
+a:"$undefined"
+7:"$undefined"
+4:"$undefined"
+18:"$undefined"
+13:"$undefined"

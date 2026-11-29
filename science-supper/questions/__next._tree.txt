@@ -1,4 +1,4 @@
-:HL["/science-supper/_next/static/css/ea0b52369ae851ac.css","style"]
+:HL["/science-supper/_next/static/css/b65e2a2b0f918e0a.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"questions","h":96,"c":"$Q2"}]]
-0:{"b":"JHCY5N--yVwmQgUgxqB8s","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"AhQXZbg0trRxJbVV1K5Yq","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
