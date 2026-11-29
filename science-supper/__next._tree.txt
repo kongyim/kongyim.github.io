@@ -1,0 +1,3 @@
+:HL["/science-supper/_next/static/css/ea0b52369ae851ac.css","style"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"JHCY5N--yVwmQgUgxqB8s","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

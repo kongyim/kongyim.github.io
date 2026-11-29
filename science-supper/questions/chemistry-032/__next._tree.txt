@@ -1,0 +1,5 @@
+:HL["/science-supper/_next/static/css/ea0b52369ae851ac.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"id","t":"d","k":"chemistry-032","s":[]},"h":65632,"c":"$Q3"}]]
+1:[["children",{"s":"questions","h":131168,"c":"$Q2"}]]
+0:{"b":"JHCY5N--yVwmQgUgxqB8s","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}

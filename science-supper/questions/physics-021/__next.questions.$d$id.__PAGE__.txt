@@ -1,0 +1,31 @@
+1:"$Sreact.fragment"
+2:I[7121,[],""]
+3:I[4581,[],""]
+c:"static/chunks/992-3b681972cc7a07a1.js"
+d:"static/chunks/482-56c3a79e842b6e57.js"
+e:"static/chunks/app/questions/%5Bid%5D/page-633262fb9fac79cd.js"
+f:I[633,["992","$c","482","$d","202","$e"],"default"]
+10:I[484,[],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[484,[],"$14"]
+16:"MetadataBoundary"
+17:I[484,[],"$16"]
+:HL["/science-supper/_next/static/css/ea0b52369ae851ac.css","style"]
+5:X
+8:X
+8:C
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$Lf","physics-021",{"question":{"id":"physics-021","subject":"physics","topics":["P2","P5"],"title":"Lifting dinner","prompt":"You lift a 15 N tray vertically through 0.8 m at constant speed. How much work do you do against gravity?","answer":"Work done = force × distance in the force's direction = 15 × 0.8 = 12 J.","discuss":"Where is that energy stored after the lift?","zh":{"title":"把晚餐舉起","prompt":"把重 15 N 的托盤以恆定速率垂直舉高 0.8 m，克服重力做了多少功？","answer":"功＝力 × 沿力方向移動的距離＝15 × 0.8＝12 J。","discuss":"舉起後，這些能量儲存在哪裏？"}}}]],null,["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$5"}}]]
+9:[["children",{"s":{"n":"id","t":"d","k":"physics-021","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"p":"$@a","v":"$8","s":"$5"},"c":"$Qb"}]]
+6:[["children",{"s":"questions","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"p":"$@7","v":"$8","s":"$5"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/science-supper/_next/static/css/ea0b52369ae851ac.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]]}],"p":"$@4","v":null,"s":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Lifting dinner · Science Supper"}],["$","meta","1",{"name":"description","content":"150 original OCR Gateway Combined Science discussion questions for the dinner table."}]]}]}],null]}],null]}],"p":"$@18","v":null,"s":"$5"}},"a":"$@19","u":"$@1a","b":"JHCY5N--yVwmQgUgxqB8s"}
+12:null
+5:300
+1a:true
+5:C
+19:0
+a:"$undefined"
+7:"$undefined"
+4:"$undefined"
+18:"$undefined"
+13:"$undefined"
