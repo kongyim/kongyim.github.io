@@ -1,3 +1,3 @@
-:HL["/science-supper/_next/static/css/b65e2a2b0f918e0a.css","style"]
+:HL["/science-supper/_next/static/css/8642d1ef02a07e21.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"AhQXZbg0trRxJbVV1K5Yq","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"p8EsxYCWj6-cYrxeHBEtm","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
